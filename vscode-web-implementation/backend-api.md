@@ -57,8 +57,8 @@ Functions that should be implemented for V1.0:
 
 ## Docker Management Layer
 
-* [ ] Create Docker containers from template image
-* [ ] Attach persistent Docker volumes
+* [ ] Create Docker containers from template image 
+* [ ] Attach persistent Docker volumes 
 * [ ] Remove containers safely
 * [ ] Remove volumes safely
 * [ ] Inspect container state
